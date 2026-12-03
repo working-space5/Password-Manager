@@ -23,8 +23,6 @@ public class PasswordEntry {
 
     private String category;
 
-    private LocalDateTime createdAt;
-
     public PasswordEntry() {
     }
 
@@ -53,20 +51,20 @@ public class PasswordEntry {
         this.website = website;
     }
 
-    public String getEncryptedUsername() {
-        return encryptedUsername;
+    public String Username() {
+        return Username;
     }
 
-    public void setEncryptedUsername(String encryptedUsername) {
-        this.encryptedUsername = encryptedUsername;
+    public void Username(String Username) {
+        this.Username = Username;
     }
 
-    public String getEncryptedPassword() {
-        return encryptedPassword;
+    public String Password() {
+        return Password;
     }
 
-    public void setEncryptedPassword(String encryptedPassword) {
-        this.encryptedPassword = encryptedPassword;
+    public void Password(String Password) {
+        this.Password = Password;
     }
 
     public String getCategory() {
@@ -75,13 +73,5 @@ public class PasswordEntry {
 
     public void setCategory(String category) {
         this.category = category;
-    }
-
-    public LocalDateTime getCreatedAt() {
-        return createdAt;
-    }
-
-    public void setCreatedAt(LocalDateTime createdAt) {
-        this.createdAt = createdAt;
     }
 }
